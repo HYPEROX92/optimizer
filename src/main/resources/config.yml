@@ -1,0 +1,34 @@
+# --- auto view-distance ---
+# Lowers view/simulation distance while the server is struggling, restores it once it recovers.
+# Set enabled: false to turn this whole feature off.
+auto-view-distance:
+  enabled: true
+  normal-view-distance: 16
+  normal-simulation-distance: 8
+  low-view-distance: 6
+  low-simulation-distance: 4
+  # average tick time (ms) above which it switches to the low settings
+  mspt-trigger: 45.0
+  # average tick time (ms) below which it switches back to normal
+  mspt-recover: 30.0
+
+# --- item merging ---
+# Groups nearby identical dropped items into fewer entities so there is less to tick and render.
+item-merging:
+  enabled: true
+  radius: 1.5
+  interval-seconds: 5
+
+# --- item despawn warning ---
+# Vanilla despawns dropped items after 5 minutes (6000 ticks) regardless of this plugin.
+item-despawn-warning:
+  enabled: true
+  warn-seconds-before: 30
+
+# --- entity cap per chunk ---
+# Extra identical mobs beyond this count in one chunk are removed to stop lag machines. 0 = off.
+mob-cap-per-chunk: 16
+
+# --- idle chunk unloading ---
+# Unloads generated chunks with no player nearby sooner than vanilla would. 0 = off (use Paper's own timings).
+unload-after-seconds: 20

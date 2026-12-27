@@ -1,0 +1,4 @@
+name: HXPerf
+version: 1.0.0
+main: me.smp.perf.Main
+api-version: '26.3'
